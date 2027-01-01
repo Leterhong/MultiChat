@@ -53,7 +53,7 @@
     "access": "public"
   },
   "dependencies": {
-    "adm-zip": "^0.6.0",
+    "adm-zip": "^0.7.2",
     "cors": "^2.8.5",
     "express": "^4.19.2"
   },
